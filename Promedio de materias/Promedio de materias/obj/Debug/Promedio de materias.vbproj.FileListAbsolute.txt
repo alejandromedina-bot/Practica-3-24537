@@ -1,0 +1,12 @@
+C:\Alejandro Medina 24537\Promedio de materias\Promedio de materias\obj\Debug\Promedio de materias.vbprojAssemblyReference.cache
+C:\Alejandro Medina 24537\Promedio de materias\Promedio de materias\obj\Debug\Promedio_de_materias.Form1.resources
+C:\Alejandro Medina 24537\Promedio de materias\Promedio de materias\obj\Debug\Promedio_de_materias.Resources.resources
+C:\Alejandro Medina 24537\Promedio de materias\Promedio de materias\obj\Debug\Promedio de materias.vbproj.GenerateResource.cache
+C:\Alejandro Medina 24537\Promedio de materias\Promedio de materias\obj\Debug\Promedio de materias.vbproj.CoreCompileInputs.cache
+C:\Alejandro Medina 24537\Promedio de materias\Promedio de materias\bin\Debug\Promedio de materias.exe.config
+C:\Alejandro Medina 24537\Promedio de materias\Promedio de materias\bin\Debug\Promedio de materias.exe
+C:\Alejandro Medina 24537\Promedio de materias\Promedio de materias\bin\Debug\Promedio de materias.pdb
+C:\Alejandro Medina 24537\Promedio de materias\Promedio de materias\bin\Debug\Promedio de materias.xml
+C:\Alejandro Medina 24537\Promedio de materias\Promedio de materias\obj\Debug\Promedio de materias.exe
+C:\Alejandro Medina 24537\Promedio de materias\Promedio de materias\obj\Debug\Promedio de materias.xml
+C:\Alejandro Medina 24537\Promedio de materias\Promedio de materias\obj\Debug\Promedio de materias.pdb
